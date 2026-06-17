@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Logs and generated files
+logs/cron.log
+logs/report.html
+logs/incidents.log*
+
+# Snapshot (written at runtime by health_check.sh)
+/tmp/linuxops_snapshot.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
